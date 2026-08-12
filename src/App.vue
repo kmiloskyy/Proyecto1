@@ -1,7 +1,16 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
+<template>
+  <div id="app">
+    <padre />
+  </div>
+</template>
+
+<script>
+import padre from './components/padre.vue'
+
+export default {
+  components: {
+    padre
+  }
+}
 </script>
 
-<template>
-  <HelloWorld />
-</template>

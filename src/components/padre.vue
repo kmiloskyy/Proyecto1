@@ -1,18 +1,21 @@
 <template>
   <div>
-    <hijo mensaje="Hola desde el padre" />
-    <hijo2 mensaje2="Hola hijo2 desde el padre" />
+    <HijoBoton @saludo="mostrarSaludo" />
+    <p v-if="mensaje">{{ mensaje }}</p>
   </div>
 </template>
 <script>
-import hijo from './hijo.vue'
-import hijo2 from './hijo2.vue'
+import HijoBoton from './HijoBoton.vue'
 export default {
-  components: {
-    hijo,
-    hijo2
+  components: { HijoBoton },
+  data() {
+    return { mensaje: '' }
+  },
+  methods: {
+    mostrarSaludo() {
+      this.mensaje = 'Hola desde el hijo';
+    }
   }
 }
 </script>
-
 
